@@ -1,0 +1,16 @@
+JWT_SECRET=your-jwt-secret
+JWT_REFRESH_SECRET=your-jwt-refresh-secret
+
+# Email Service Configuration
+EMAIL_PROVIDER="mock"
+EMAIL_FROM="noreply@tu-dominio.com"
+EMAIL_FROM_NAME="Tu App"
+
+# Security Configuration
+MAX_LOGIN_ATTEMPTS=5
+ACCOUNT_LOCKOUT_DURATION=30
+EMAIL_VERIFICATION_EXPIRY=24
+PASSWORD_RESET_EXPIRY=1
+
+# Frontend URL
+FRONTEND_URL=http://localhost:5175

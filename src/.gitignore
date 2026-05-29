@@ -1,0 +1,149 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Archivos de construcción
+dist/
+build/
+dist-test/
+
+# Archivos de entorno
+.env
+.env.*
+!.env.example
+!.env.test
+.dev.vars
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Coverage de tests
+coverage/
+.nyc_output/
+
+# IDE y editores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Archivos de configuración local
+.eslintcache
+
+# Archivos de sistema
+*.pid
+*.seed
+*.pid.lock
+
+# Archivos de depuración
+*.log
+*.tsbuildinfo
+
+# Archivos de configuración local
+.eslintcache
+
+# Archivos de pruebas
+/test-results/
+/test-reports/
+
+# Archivos temporales
+.tmp/
+temp/
+
+# Archivos de paquetes
+*.tgz
+
+# Archivos de configuración local
+.eslintcache
+
+# Archivos de configuración de IDE
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos de configuración de Windows
+[Dd]esktop.ini
+
+# Archivos de configuración de macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de configuración de Linux
+*~
+.fuse_hidden*
+
+# Archivos de configuración de Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Archivos de configuración de WebStorm
+.idea/
+*.iml
+.idea_modules/
+
+# Archivos de configuración de Vim
+*.swp
+*.swo
+*~
+
+# Archivos de configuración de Emacs
+*~
+\#*
+.\#*
+
+# Archivos de configuración de IntelliJ
+*.iws
+*.ipr
+*.iml
+.idea/
+
+# Archivos de configuración de Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos de configuración de NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Archivos de configuración de Eclipse
+.settings/
+bin/
+.tmp/
+.tmp_*/
+*.launch
+
+# Archivos de configuración de JetBrains Rider
+.idea/
+*.sln.iml
+*.csproj.user
+*.userprefs
+*.suo
+*.user

@@ -1,0 +1,74 @@
+# Configuración de ejemplo para usar MailChannels con Cloudflare Workers
+# Copia estas configuraciones a tu wrangler.toml
+
+name = "cloudflare-auth-v2"
+main = "src/index.ts"
+compatibility_date = "2024-07-15"
+
+# Variables para desarrollo local
+[vars]
+NODE_ENV = "development"
+LOG_LEVEL = "debug"
+FRONTEND_URL = "http://localhost:3000"
+
+# Variables de email - MailChannels (NO necesita API key para uso básico)
+EMAIL_FROM = "noreply@tu-dominio.com"
+EMAIL_FROM_NAME = "Tu App"
+
+# Estas son opcionales pero mejoran la deliverability
+# DKIM_DOMAIN = "tu-dominio.com"
+# DKIM_SELECTOR = "mailchannels"
+
+# Variables de seguridad
+MAX_LOGIN_ATTEMPTS = "5"
+ACCOUNT_LOCKOUT_DURATION = "30"
+EMAIL_VERIFICATION_EXPIRY = "24"
+PASSWORD_RESET_EXPIRY = "1"
+
+# Binding para base de datos
+[[d1_databases]]
+binding = "DB"
+database_name = "cloudflare-auth-v2-dev"
+database_id = "tu-database-id-dev"
+
+# Configuración para producción
+[env.production]
+name = "cloudflare-auth-v2-production"
+
+[env.production.vars]
+NODE_ENV = "production"
+LOG_LEVEL = "info"
+FRONTEND_URL = "https://tu-dominio.com"
+
+# Variables de email para producción
+EMAIL_FROM = "noreply@tu-dominio.com"
+EMAIL_FROM_NAME = "Tu App"
+
+# DKIM para mejor deliverability en producción (opcional)
+# DKIM_DOMAIN = "tu-dominio.com"
+# DKIM_SELECTOR = "mailchannels"
+
+# Variables de seguridad para producción
+MAX_LOGIN_ATTEMPTS = "3"
+ACCOUNT_LOCKOUT_DURATION = "60"
+EMAIL_VERIFICATION_EXPIRY = "24"
+PASSWORD_RESET_EXPIRY = "1"
+
+# Base de datos de producción
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "cloudflare-auth-v2-prod"
+database_id = "tu-database-id-prod"
+
+# Secretos (usar wrangler secret put para configurar)
+# wrangler secret put JWT_SECRET
+# wrangler secret put JWT_EXPIRATION --env production
+# wrangler secret put JWT_REFRESH_EXPIRATION --env production
+
+# Si usas DKIM (opcional para mejor deliverability):
+# wrangler secret put DKIM_PRIVATE_KEY --env production
+
+# Para configurar los secretos:
+# wrangler secret put JWT_SECRET
+# wrangler secret put JWT_EXPIRATION 
+# wrangler secret put JWT_REFRESH_EXPIRATION
